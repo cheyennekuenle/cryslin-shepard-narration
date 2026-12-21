@@ -433,47 +433,48 @@ textarea { resize: vertical; }
 .link-pending small { display: block; font-size: .75rem; }
 
 .dedication {
-  text-align: center;
-  border-top: 1px solid var(--line);
-  padding-block: clamp(3.5rem, 7vw, 7.25rem);
+  padding-block: clamp(3.75rem, 8vw, 7.5rem);
   background:
-    radial-gradient(ellipse at 50% 67%, #be8b5130, transparent 64%),
-    radial-gradient(ellipse at 50% 0%, #56363955, transparent 61%),
-    linear-gradient(180deg, #181b17, #0a1511);
+    linear-gradient(90deg, transparent, #ad8a546b, transparent) top / 100% 1px no-repeat,
+    radial-gradient(ellipse at 41% 60%, #d7a36a32, transparent 58%),
+    radial-gradient(ellipse at 62% 68%, #703f472b, transparent 62%),
+    linear-gradient(180deg, var(--night), #171f18 31%, #1d2019 69%, #0a1511);
 }
-.dedication-inner { max-width: 54rem; }
+.dedication-inner { max-width: 55rem; }
+.dedication-letter {
+  max-width: 38rem;
+  margin-inline: auto;
+  padding-inline-start: clamp(1rem, 3.2vw, 2.5rem);
+  border-inline-start: 1px solid #b8955b80;
+  font: 500 clamp(1.3rem, 2.15vw, 1.625rem)/1.35 var(--display);
+}
 .dedication-ornament {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: .7rem;
-  margin-bottom: 1.25rem;
+  display: block;
+  margin-bottom: .9rem;
   color: var(--gold);
 }
-.dedication-ornament::before, .dedication-ornament::after {
-  content: '';
-  width: 3rem;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, var(--gold));
-}
-.dedication-ornament::after { transform: scaleX(-1); }
-.dedication-ornament span { width: .42rem; height: .42rem; border: 1px solid; transform: rotate(45deg); }
-.dedication h2 { font-size: clamp(2.65rem, 5.8vw, 5.4rem); line-height: 1; }
-.dedication h2 em { display: block; color: var(--gold-light); }
-.dedication-letter {
-  max-width: 36rem;
-  margin: 1.35rem auto 0;
-  font: italic 500 clamp(1.35rem, 2.5vw, 1.7rem)/1.35 var(--display);
-}
-.dedication-letter p + p { margin-top: .85em; color: var(--gold-light); text-wrap: balance; }
+.dedication h2 { font-size: clamp(2.4rem, 5.7vw, 5.4rem); line-height: .96; text-wrap: initial; }
+.dedication-letter p { text-wrap: pretty; }
+.dedication h2 em { display: block; margin-top: .08em; color: var(--gold-light); font-size: .88em; }
+.dedication-letter h2 + p { margin-top: clamp(1.2rem, 2.8vw, 1.8rem); }
+.dedication-signoff { margin-top: .85em; color: var(--gold-light); font-style: italic; }
+.dedication-signoff span { display: block; }
 .dedication-frame {
-  margin: clamp(1.85rem, 4vw, 3rem) 0 0;
-  padding: clamp(4px, .65vw, 8px);
-  border: 1px solid #a68754;
-  background: linear-gradient(135deg, #9a7949, #d8bb81 25%, #705233 68%, #b89964);
-  box-shadow: inset 0 0 0 1px #42311e, 0 1.25rem 3rem #060d0ac9, 0 0 3.5rem #d8a46326;
+  position: relative;
+  margin: clamp(2rem, 5vw, 4rem) 0 0;
+  padding: clamp(6px, 1vw, 12px);
+  border: 1px solid #a28150;
+  background: linear-gradient(145deg, #b79660, #d0b07b 22%, #705132 57%, #a3804d 84%, #7e5d39);
+  box-shadow: inset 0 0 0 1px #4a3423, 0 1.35rem 3.6rem #080d0ac4, 0 0 4.5rem #d19a5d26;
 }
-.dedication-frame img { width: 100%; height: auto; outline: 1px solid #4b3722; }
+.dedication-frame::before {
+  content: '';
+  position: absolute;
+  inset: clamp(3px, .45vw, 5px);
+  border: 1px solid #f1d49c82;
+  pointer-events: none;
+}
+.dedication-frame img { width: 100%; height: auto; outline: 1px solid #4a3423; }
 
 footer { text-align: center; padding: 2.8rem var(--gutter) 1.5rem; background: #0a1511; border-top: 1px solid var(--line); }
 .footer-inscription { color: var(--gold); font-size: .62rem; margin-bottom: 1rem; }
