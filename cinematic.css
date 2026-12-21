@@ -303,6 +303,66 @@ summary::-webkit-details-marker { display: none; }
 .audio-options audio { margin-top: .35rem; }
 .sample-status { font-size: .85rem; color: var(--gold-light); }
 
+.narrator {
+  isolation: isolate;
+  overflow: hidden;
+  border-block: 1px solid var(--line);
+  background: radial-gradient(ellipse at 24% 43%, #2d4839, transparent 65%),
+    linear-gradient(125deg, var(--deep), var(--night) 85%);
+}
+.narrator::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url('assets/twilight-mist.svg') 15% 72% / max(60rem, 84%) auto no-repeat;
+  opacity: .24;
+  pointer-events: none;
+}
+.narrator-layout {
+  max-width: 65rem;
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  gap: clamp(2.25rem, 8vw, 8rem);
+  align-items: center;
+}
+.narrator-copy { grid-column: 2; grid-row: 1; }
+.narrator h2 { font-size: clamp(3rem, 6.6vw, 6.5rem); text-wrap: initial; }
+.narrator h2 em { display: block; color: var(--gold-light); }
+.narrator-description { max-width: 40ch; margin-top: 1.25rem; color: var(--muted); }
+.narrator .text-link { gap: .55rem; }
+.narrator-portrait {
+  position: relative;
+  grid-column: 1;
+  grid-row: 1;
+  width: 100%;
+  max-width: 24rem;
+  margin: 0;
+  padding: clamp(.4rem, 1vw, .7rem);
+  border: 1px solid #b99b6599;
+  background: var(--night);
+  box-shadow: 0 1.5rem 3rem #08120e66;
+}
+.narrator-portrait::before {
+  content: '';
+  position: absolute;
+  inset: .65rem .65rem -.65rem -.65rem;
+  z-index: -1;
+  border: 1px solid var(--line);
+  pointer-events: none;
+}
+.narrator-portrait img { width: 100%; height: auto; }
+.narrator-portrait figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .35rem .75rem;
+  padding: .8rem .35rem .25rem;
+  font: 500 1.45rem/1 var(--display);
+}
+.narrator-portrait .profession { margin: 0; color: var(--gold); font-size: .59rem; }
+
 .experience, .faq { color-scheme: light; background: radial-gradient(ellipse at 81% 20%, #f8f1e3, transparent 68%), var(--paper); color: var(--ink); }
 .experience .eyebrow, .experience .section-ornament, .faq .eyebrow, .faq .section-ornament { color: var(--gold-ink); }
 .experience .section-heading { max-width: 46rem; }
@@ -415,6 +475,8 @@ footer { text-align: center; padding: 2.8rem var(--gutter) 1.5rem; background: #
   .fog-one { left: 1%; top: 19%; }
   .fog-two { left: 12%; top: 33%; }
   .portfolio-heading { grid-template-columns: minmax(0, 1fr); gap: 1.15rem; }
+  .narrator-layout { grid-template-columns: minmax(0, 1fr); }
+  .narrator-copy, .narrator-portrait { grid-area: auto; }
   .expertise-grid { grid-template-columns: minmax(0, 1fr); gap: 1.4rem; }
 }
 
