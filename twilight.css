@@ -565,6 +565,134 @@ h3 {
   color: var(--muted);
 }
 
+.narrator {
+  padding-block: clamp(70px, 8vw, 120px);
+  background:
+    linear-gradient(180deg, #102019 0%, #10201918 34%, #10201930 68%, #102019 100%),
+    linear-gradient(105deg, #132c22cc, #102019dd 51%, #102019fa 86%),
+    url('assets/north-cascades-fog-compact.webp') center 47% / cover no-repeat,
+    #102019;
+  border-top: 1px solid var(--border);
+  text-align: left;
+}
+
+.narrator-layout {
+  max-width: 1050px;
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  grid-template-rows: 1fr auto auto 1fr;
+  grid-template-areas:
+    'portrait .'
+    'portrait heading'
+    'portrait intro'
+    'portrait .';
+  column-gap: clamp(42px, 8vw, 115px);
+}
+
+.narrator-heading {
+  grid-area: heading;
+}
+
+.narrator-heading .eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 0 0 22px;
+  text-transform: uppercase;
+}
+
+.narrator-heading .eyebrow::before {
+  content: '';
+  width: 38px;
+  height: 1px;
+  background: var(--gold);
+}
+
+.narrator-heading h2 {
+  margin: 0;
+  color: var(--ivory);
+  font: 500 clamp(46px, 5.5vw, 84px)/.94 'Cormorant Garamond', Georgia, serif;
+  letter-spacing: -.035em;
+}
+
+.narrator-heading em {
+  display: block;
+  margin-top: .08em;
+  color: var(--gold-light);
+  font-size: .92em;
+}
+
+.narrator-portrait {
+  grid-area: portrait;
+  align-self: center;
+  margin: 0;
+  padding: 9px;
+  border: 1px solid var(--gold);
+  outline: 1px solid var(--border);
+  outline-offset: 6px;
+  background: #102019;
+  box-shadow: 0 20px 48px #080f0c99;
+}
+
+.narrator-portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.narrator-portrait figcaption {
+  display: grid;
+  gap: 3px;
+  justify-items: center;
+  padding: 12px 4px 5px;
+  color: var(--gold-light);
+  font: 500 clamp(12px, 1.4vw, 16px)/1.4 Cinzel, Georgia, serif;
+  letter-spacing: .12em;
+  text-align: center;
+}
+
+.narrator-portrait figcaption span + span {
+  color: var(--gold);
+  font-size: 9px;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+}
+
+.narrator-intro {
+  grid-area: intro;
+}
+
+.narrator-intro p {
+  max-width: 31ch;
+  margin: 24px 0 28px;
+  color: var(--ivory);
+  font-size: clamp(21px, 2vw, 26px);
+  line-height: 1.45;
+}
+
+.narrator-link {
+  gap: 13px;
+}
+
+@media (max-width: 750px) {
+  .narrator-layout {
+    max-width: 440px;
+    padding-inline: 8px;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+    grid-template-areas: 'heading' 'portrait' 'intro';
+    row-gap: 32px;
+  }
+
+  .narrator-heading h2 {
+    font-size: clamp(43px, 8vw, 65px);
+  }
+
+  .narrator-intro p {
+    margin-top: 0;
+  }
+}
+
 .experience, .faq {
   background: #e9e9df;
   color: #263c31;
