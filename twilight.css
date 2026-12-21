@@ -1215,3 +1215,73 @@ footer::before {
   }
 }
 
+
+/* Original audiobook artwork */
+
+.book-art {
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  position: relative;
+}
+
+.book-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  border-radius: inherit;
+}
+
+.kingdom {
+  background: #34445c;
+}
+
+.audio-slot audio {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin: 16px auto;
+  color-scheme: dark;
+}
+
+.audio-card {
+  min-width: 0;
+}
+
+@media (max-width: 600px) {
+  .audio-slot audio {
+    width: 100%;
+  }
+}
+
+
+/* Audiobook production stages */
+
+.status-completed {
+  background: rgba(75, 120, 91, .18);
+  color: #b9dfc5;
+  border-color: #749b81;
+}
+
+.status-upcoming {
+  background: rgba(200, 174, 121, .12);
+  color: #dfc99a;
+  border-color: #c8ae79;
+}
+
+.forbidden-love {
+  background:
+    radial-gradient(
+      ellipse at top,
+      #54323f,
+      #21151e 75%
+    );
+}
+
+.production-badge {
+  white-space: normal;
+  line-height: 1.5;
+  text-align: center;
+}
+
