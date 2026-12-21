@@ -3,11 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Cryslin Shepard Narration. Where stories find their voice.">
-<meta name="theme-color" content="#142820">
-<title>Cryslin Shepard | Narration</title>
+<meta name="description" content="Cryslin Shepard, audiobook narrator. Immersive storytelling, distinct character voices and emotionally driven performances.">
+<meta name="theme-color" content="#101e19">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cryslin Shepard Narration">
+<meta property="og:description" content="Where stories find their voice.">
+<title>Cryslin Shepard | Audiobook Narrator</title>
 <link rel="icon" type="image/webp" href="assets/cryslin-logo.webp">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="twilight.css">
+<script src="links.js" defer></script>
 <script src="script.js" defer></script>
 </head>
 
@@ -15,28 +20,60 @@
 
 <a class="skip-link" href="#main">Skip to content</a>
 
+<div class="announcement">
+  ✧ &nbsp; WHERE STORIES FIND THEIR VOICE &nbsp; ✧
+</div>
+
 <header class="header">
-  <a href="#home" class="brand" aria-label="Cryslin Shepard home">
+
+  <a href="#home" class="brand">
     <img class="site-logo nav-logo" src="assets/cryslin-logo.webp" alt="" width="115" height="101">
-    <span class="brand-name">Cryslin Shepard
+    <span class="brand-name">
+      Cryslin Shepard
       <small>NARRATION</small>
     </span>
   </a>
 
   <button class="menu-toggle"
-    aria-label="Open navigation"
+    aria-label="Toggle navigation"
     aria-expanded="false"
     aria-controls="navigation">
     <span></span><span></span><span></span>
   </button>
 
   <nav id="navigation" aria-label="Main navigation">
+
     <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#demos">Voice Demos</a>
-    <a href="#portfolio">Portfolio</a>
-    <a href="#contact" class="nav-contact">Contact</a>
+
+    <details class="nav-group">
+      <summary>Discover</summary>
+      <div class="nav-panel">
+        <a href="#portfolio">Featured Projects</a>
+        <a href="#demos">Voice Samples</a>
+      </div>
+    </details>
+
+    <details class="nav-group">
+      <summary>About</summary>
+      <div class="nav-panel">
+        <a href="#about">Experience &amp; Expertise</a>
+        <a href="#philosophy">Storytelling Philosophy</a>
+        <a href="#testimonials">Testimonials</a>
+      </div>
+    </details>
+
+    <details class="nav-group">
+      <summary>Information</summary>
+      <div class="nav-panel">
+        <a href="#faq">Frequently Asked Questions</a>
+        <a href="#inquiry">Project Inquiries</a>
+      </div>
+    </details>
+
+    <a href="#contact" class="nav-contact">Connect</a>
+
   </nav>
+
 </header>
 
 <main id="main">
@@ -44,20 +81,34 @@
 <section id="home" class="hero">
 
   <picture class="hero-forest" aria-hidden="true">
-    <source media="(max-aspect-ratio: 1/1)" srcset="assets/north-cascades-fog-portrait.webp">
+    <source media="(max-aspect-ratio: 1/1)"
+      srcset="assets/north-cascades-fog-portrait.webp">
     <img src="assets/north-cascades-fog.webp"
-      srcset="assets/north-cascades-fog-compact.webp 1280w, assets/north-cascades-fog.webp 2048w"
-      sizes="100vw" width="2048" height="1344" fetchpriority="high" alt="">
+      srcset="assets/north-cascades-fog-compact.webp 1280w,
+      assets/north-cascades-fog.webp 2048w"
+      sizes="100vw"
+      width="2048" height="1344"
+      fetchpriority="high" alt="">
   </picture>
 
+  <div class="fog-container" aria-hidden="true">
+    <div class="fog fog-one"></div>
+    <div class="fog fog-two"></div>
+    <div class="fog fog-three"></div>
+    <div class="fog fog-four"></div>
+  </div>
+
+  <div class="hero-shade" aria-hidden="true"></div>
+
   <div class="hero-content">
+
     <img class="site-logo hero-logo" src="assets/cryslin-logo.webp" alt="" width="115" height="101">
 
-    <p class="eyebrow">THE ART OF STORYTELLING</p>
+    <p class="eyebrow">WELCOME TO</p>
 
     <h1>Cryslin Shepard</h1>
 
-    <p class="profession">Audiobook Narration &amp; Voice Artistry</p>
+    <p class="profession">AUDIOBOOK NARRATOR</p>
 
     <div class="ornament" aria-hidden="true">
       <span></span> ◆ <span></span>
@@ -66,130 +117,507 @@
     <p class="tagline">Where stories find their voice.</p>
 
     <div class="hero-buttons">
-      <a class="button primary" href="#demos">Discover My Voice</a>
-      <a class="button secondary" href="#contact">Work With Me</a>
+      <a class="button primary" href="#demos">
+        Discover My Voice
+      </a>
+      <a class="button secondary" href="#portfolio">
+        Explore My Work
+      </a>
     </div>
+
+    <div class="hero-audible">
+      <span data-link="audible">Listen on Audible →</span>
+    </div>
+
   </div>
 
-  <a href="#about" class="scroll-indicator">
-    Explore
+  <a href="#portfolio" class="scroll-indicator">
+    Discover the Stories
     <span aria-hidden="true">↓</span>
   </a>
 
 </section>
 
-<section id="about" class="section about">
-  <div class="section-inner narrow">
+<section class="overview" aria-label="Portfolio overview">
 
-    <p class="eyebrow">BEHIND THE VOICE</p>
-    <h2>Meet Cryslin</h2>
+  <div class="overview-grid">
 
-    <div class="ornament" aria-hidden="true">
-      <span></span> ◆ <span></span>
+    <div>
+      <strong>02</strong>
+      <span>Featured Projects</span>
     </div>
 
-    <p class="intro">
-      Every story carries a world within its pages.
-      Narration gives that world a voice.
-    </p>
+    <div>
+      <strong>03</strong>
+      <span>Voice Sample Categories</span>
+    </div>
 
-    <p class="placeholder">
-      Cryslin's official biography will appear here.
-    </p>
+    <div>
+      <strong>02</strong>
+      <span>Featured Testimonials</span>
+    </div>
 
   </div>
+
+</section>
+
+<section id="portfolio" class="section portfolio">
+
+  <div class="section-inner">
+
+    <p class="eyebrow">THE AUDIOBOOK COLLECTION</p>
+
+    <h2>Featured Projects</h2>
+
+    <div class="section-ornament">✧ ───── ✧ ───── ✧</div>
+
+    <p class="intro">
+      Immersive Narratives in Multiple Genres
+    </p>
+
+    <p class="section-description">
+      Explore a selection of my audiobook narration and
+      voice work, featuring immersive storytelling,
+      distinct character voices, and emotionally driven
+      performances.
+    </p>
+
+    <div class="project-grid" data-carousel="audiobook">
+
+      <article class="project-card">
+
+        <div class="book-art shadow-ash"
+          data-cover="assets/books/shadow-and-ash.webp">
+          <span>CRYMSYN HART</span>
+          <strong>Shadow<br>&amp; Ash</strong>
+          <small>AUDIOBOOK</small>
+        </div>
+
+        <div class="project-info">
+          <p class="eyebrow">FEATURED NARRATION</p>
+          <h3>Shadow &amp; Ash</h3>
+          <p>Written by Crymsyn Hart</p>
+          <p>Narrated by Cryslin Shepard</p>
+          <span class="text-link" data-link="shadowAndAsh">
+            Listen to the Audiobook →
+          </span>
+        </div>
+
+      </article>
+
+      <article class="project-card">
+
+        <div class="book-art dragonkin"
+          data-cover="assets/books/dragonkin.webp">
+          <span>CRYMSYN HART</span>
+          <strong>Dragonkin</strong>
+          <small>AUDIOBOOK</small>
+        </div>
+
+        <div class="project-info">
+          <p class="eyebrow">UPCOMING NARRATION</p>
+          <h3>Dragonkin</h3>
+          <p>Written by Crymsyn Hart</p>
+          <p>Narrated by Cryslin Shepard</p>
+          <span class="production-badge">IN PRODUCTION</span>
+        </div>
+
+      </article>
+
+    </div>
+
+  </div>
+
 </section>
 
 <section id="demos" class="section demos">
+
   <div class="section-inner">
 
-    <p class="eyebrow">LISTEN &amp; DISCOVER</p>
-    <h2>Voice Demos</h2>
+    <p class="eyebrow">THE VOICE COLLECTION</p>
+    <h2>Voice Samples</h2>
+    <div class="section-ornament">✧ ───── ✧ ───── ✧</div>
 
-    <p class="section-description">
-      Discover the atmosphere, emotion and character
-      that narration brings to a story.
+    <p class="intro">
+      Performance rooted in emotion, character, and story.
     </p>
 
     <div class="card-grid">
 
-      <article class="glass-card">
-        <div class="card-symbol" aria-hidden="true">✧</div>
-        <h3>Fantasy</h3>
-        <p>Immersive worlds and unforgettable characters.</p>
-        <span class="sample-status">Sample coming soon</span>
+      <article class="glass-card audio-card">
+        <p class="eyebrow">SAMPLE 01</p>
+        <div class="sound-wave" aria-hidden="true"></div>
+        <h3>Tense and Emotional Dialogue</h3>
+        <div class="audio-slot"
+          data-audio="assets/audio/emotional-dialogue.mp3">
+          <p class="sample-status">Recording awaiting upload</p>
+        </div>
       </article>
 
-      <article class="glass-card">
-        <div class="card-symbol" aria-hidden="true">♡</div>
-        <h3>Romance</h3>
-        <p>Emotion, connection and heartfelt storytelling.</p>
-        <span class="sample-status">Sample coming soon</span>
+      <article class="glass-card audio-card">
+        <p class="eyebrow">SAMPLE 02</p>
+        <div class="sound-wave" aria-hidden="true"></div>
+        <h3>Narrative</h3>
+        <div class="audio-slot"
+          data-audio="assets/audio/narrative.mp3">
+          <p class="sample-status">Recording awaiting upload</p>
+        </div>
       </article>
 
-      <article class="glass-card">
-        <div class="card-symbol" aria-hidden="true">☾</div>
-        <h3>Atmospheric Fiction</h3>
-        <p>Mystery, depth and compelling storytelling.</p>
-        <span class="sample-status">Sample coming soon</span>
+      <article class="glass-card audio-card">
+        <p class="eyebrow">SAMPLE 03</p>
+        <div class="sound-wave" aria-hidden="true"></div>
+        <h3>Character Dialogue</h3>
+        <div class="audio-slot"
+          data-audio="assets/audio/character-dialogue.mp3">
+          <p class="sample-status">Recording awaiting upload</p>
+        </div>
       </article>
 
     </div>
+
   </div>
+
 </section>
 
-<section id="portfolio" class="section portfolio">
-  <div class="section-inner narrow">
+<section id="about" class="section experience">
 
-    <p class="eyebrow">STORIES BROUGHT TO LIFE</p>
-    <h2>Audiobook Portfolio</h2>
+  <div class="section-inner">
 
-    <div class="ornament" aria-hidden="true">
-      <span></span> ◆ <span></span>
-    </div>
+    <p class="eyebrow">BEHIND THE VOICE</p>
+    <h2>Experience and Expertise</h2>
+    <div class="section-ornament">✧ ───── ✧ ───── ✧</div>
 
-    <div class="glass-card portfolio-card">
-      <p>Selected narration projects</p>
-      <p class="placeholder">
-        Official audiobook covers and listening links
-        will be added here.
-      </p>
+    <div class="expertise-grid">
+
+      <article>
+        <span class="expertise-number">01</span>
+        <h3>Character and Emotion</h3>
+        <p>
+          I bring distinct voices, grounded character choices,
+          and expressive delivery to every performance,
+          helping each character feel authentic while keeping
+          the listener connected to the story.
+        </p>
+      </article>
+
+      <article>
+        <span class="expertise-number">02</span>
+        <h3>Collaborative by Nature</h3>
+        <p>
+          I believe great narration is a partnership.
+          I work with authors and producers to understand
+          the heart of the story and honor the writer's
+          vision to create a performance that feels true
+          to the book.
+        </p>
+      </article>
+
+      <article>
+        <span class="expertise-number">03</span>
+        <h3>Versatile Storytelling</h3>
+        <p>
+          From intimate moments to heightened emotion and
+          dynamic character work, I adapt my performance
+          to the needs of the story while maintaining a
+          natural and engaging listening experience.
+        </p>
+      </article>
+
     </div>
 
   </div>
+
+</section>
+
+<section id="philosophy" class="section philosophy">
+
+  <div class="philosophy-frame">
+
+    <p class="eyebrow">THE ART OF NARRATION</p>
+    <h2>Vivid Storytelling Through Voice</h2>
+
+    <div class="section-ornament">✧ ───── ✧ ───── ✧</div>
+
+    <p class="philosophy-lead">
+      Every story deserves a voice that makes
+      listeners feel something.
+    </p>
+
+    <p>
+      I approach every audiobook as more than a recording,
+      it’s an invitation into another world. Through
+      expressive character work, thoughtful pacing, and
+      emotional performance, I bring each story to life
+      with care.
+    </p>
+
+    <div class="gold-line"></div>
+
+    <p class="philosophy-ending">
+      Because the right voice doesn’t simply tell a story.
+      <br>
+      <em>It makes you feel like you’re there.</em>
+    </p>
+
+  </div>
+
+</section>
+
+<section id="testimonials" class="section testimonials">
+
+  <div class="section-inner">
+
+    <p class="eyebrow">WORDS FROM AUTHORS AND LISTENERS</p>
+    <h2>Crafting Immersive Narratives</h2>
+    <div class="section-ornament">✧ ───── ✧ ───── ✧</div>
+
+    <div class="testimonial-grid" data-carousel="testimonial">
+
+      <figure class="testimonial-card">
+
+        <div class="quote-mark" aria-hidden="true">“</div>
+
+        <blockquote>
+          Cryslin is a gem of a narrator. She is fun to work
+          with and very professional. She brought my characters
+          to life in Shadow &amp; Ash. She met all the deadlines
+          in a timely manner and was open to suggestions about
+          characters. I would work with her again any time.
+        </blockquote>
+
+        <figcaption>
+          <strong>Crymsyn Hart</strong>
+          <span>Author and Collaborator</span>
+        </figcaption>
+
+      </figure>
+
+      <figure class="testimonial-card">
+
+        <div class="quote-mark" aria-hidden="true">“</div>
+
+        <blockquote>
+          Cryslin is an incredibly engaging narrator!
+          Her character voices are distinct and easy to
+          tell apart, her inflections hit every emotional
+          note, and her audio production is clear from
+          start to finish. She brings so much natural
+          energy into the story that I was completely
+          sucked in the entire time. Anyone looking for
+          a narrator who can captivate listeners and bring
+          their stories to life needs to work with Cryslin!
+        </blockquote>
+
+        <figcaption>
+          <strong>Erin Jackson</strong>
+          <span>Audiobook Listener and Fan</span>
+        </figcaption>
+
+      </figure>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="faq" class="section faq">
+
+  <div class="section-inner narrow">
+
+    <p class="eyebrow">DISCOVER MORE</p>
+    <h2>Frequently Asked Questions</h2>
+    <div class="section-ornament">✧ ───── ✧ ───── ✧</div>
+
+    <div class="faq-list">
+
+      <details>
+        <summary>Where can I explore Cryslin's work?</summary>
+        <p>
+          Explore the featured audiobook projects and
+          voice sample collection on this website.
+          <a href="#portfolio">View the collection.</a>
+        </p>
+      </details>
+
+      <details>
+        <summary>What voice samples are featured?</summary>
+        <p>
+          The collection includes narrative, character
+          dialogue, and tense and emotional dialogue.
+        </p>
+      </details>
+
+      <details>
+        <summary>How can I prepare a project inquiry?</summary>
+        <p>
+          Use the inquiry section below to prepare
+          your project details for an email.
+        </p>
+      </details>
+
+      <details>
+        <summary>Where can I follow upcoming projects?</summary>
+        <p>
+          Explore the featured projects section and
+          Cryslin's official social media profiles
+          when their links are available.
+        </p>
+      </details>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="inquiry" class="section inquiry">
+
+  <div class="inquiry-frame">
+
+    <p class="eyebrow">FOR AUTHORS AND PRODUCERS</p>
+    <h2>Bring Your Story to Life</h2>
+    <div class="section-ornament">✧ ───── ✧ ───── ✧</div>
+
+    <p class="intro">Prepare your audiobook project inquiry.</p>
+
+    <form id="project-form">
+
+      <div class="form-grid">
+
+        <label>
+          Your Name
+          <input name="name" autocomplete="name" required>
+        </label>
+
+        <label>
+          Email Address
+          <input name="email" type="email"
+            autocomplete="email" required>
+        </label>
+
+        <label class="full">
+          Book Title
+          <input name="book" required>
+        </label>
+
+        <label>
+          Genre
+          <select name="genre">
+            <option value="">Select Genre</option>
+            <option>Fantasy</option>
+            <option>Romantasy</option>
+            <option>Romance</option>
+            <option>Horror</option>
+            <option>Mystery / Thriller</option>
+            <option>Science Fiction</option>
+            <option>Literary Fiction</option>
+            <option>Nonfiction</option>
+            <option>Other</option>
+          </select>
+        </label>
+
+        <label>
+          Approximate Word Count
+          <input name="words" type="number" min="1">
+        </label>
+
+        <label class="full">
+          Preferred Timeline
+          <input name="timeline">
+        </label>
+
+        <label class="full">
+          Tell Me About Your Story
+          <textarea name="message" rows="6"
+            maxlength="3000" required></textarea>
+        </label>
+
+      </div>
+
+      <button class="button primary" type="submit">
+        Prepare Project Inquiry
+      </button>
+
+      <p id="form-status" role="status">
+        This form prepares an inquiry draft.
+        Your information is not automatically submitted.
+      </p>
+
+      <div id="draft-area" hidden>
+
+        <label for="draft">Prepared Inquiry</label>
+        <textarea id="draft" rows="10" readonly></textarea>
+
+        <button class="button secondary"
+          type="button" id="copy-inquiry">
+          Copy Inquiry
+        </button>
+
+        <a class="button primary" id="email-inquiry" hidden>
+          Open Email Draft
+        </a>
+
+      </div>
+
+    </form>
+
+  </div>
+
 </section>
 
 <section id="contact" class="section contact">
+
   <div class="section-inner narrow">
 
-    <p class="eyebrow">LET'S CREATE SOMETHING</p>
-    <h2>Bring Your Story to Life</h2>
+    <p class="eyebrow">FOLLOW THE STORY</p>
+    <h2>Let's Create Magic</h2>
 
-    <p class="intro">
-      Every story deserves a voice.
-    </p>
+    <div class="section-ornament">✧ ───── ✧ ───── ✧</div>
 
-    <p class="placeholder">
-      Official booking and contact details will be
-      added once confirmed.
-    </p>
+    <p class="intro">Connect with Me</p>
 
-    <a class="button secondary" href="#home">Return to the Forest</a>
+    <div class="social-grid">
+      <span data-link="tiktok">TikTok →</span>
+      <span data-link="instagram">Instagram →</span>
+      <span data-link="facebook">Facebook →</span>
+      <span data-link="threads">Threads →</span>
+      <span data-link="audible">Audible →</span>
+      <span data-link="email">Email Me Here →</span>
+    </div>
 
   </div>
+
 </section>
 
 </main>
 
 <footer>
+
   <img class="site-logo footer-logo" src="assets/cryslin-logo.webp" alt="" width="115" height="101">
+
   <p class="footer-name">Cryslin Shepard Narration</p>
   <p class="footer-tagline">Where stories find their voice.</p>
+
+  <div class="footer-links">
+    <a href="#home">Home</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#demos">Voice Samples</a>
+    <a href="#about">About</a>
+    <a href="#inquiry">Inquiries</a>
+    <a href="#contact">Connect</a>
+  </div>
+
   <p class="copyright">
     &copy; <span id="year">2026</span>
     Cryslin Shepard Narration.
   </p>
+
 </footer>
+
+<a href="#home" class="back-top"
+  aria-label="Back to top" hidden>↑</a>
 
 </body>
 </html>
