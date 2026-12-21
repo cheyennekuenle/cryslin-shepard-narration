@@ -9,8 +9,8 @@ python3 -m http.server 8000
 
 ## Features
 
-- Original SVG forest artwork
-- Animated atmospheric fog
+- Original Cryslin Shepard logo and favicon
+- Locally hosted Pacific Northwest photography in responsive WebP sizes
 - Responsive navigation
 - Emerald and antique gold branding
 - Narration demo and portfolio sections
@@ -19,9 +19,17 @@ python3 -m http.server 8000
 - No external JavaScript dependencies
 - No tracking scripts
 
+## Photography credits
+
+| Website assets | Photographer and original | Edits |
+| --- | --- | --- |
+| `assets/north-cascades-fog.webp`, `assets/north-cascades-fog-compact.webp`, `assets/north-cascades-fog-portrait.webp` | [Joel Swick — Foggy mountainside, North Cascades National Park, Washington](https://unsplash.com/photos/a-forest-filled-with-lots-of-trees-covered-in-fog-OXMs_I2R2DE) | Landscape crops and resized portrait, encoded as WebP |
+| `assets/oregon-forest-dusk.webp` | [Cristofer Maximilian — Evergreen forest at dusk, Oregon](https://unsplash.com/photos/foggy-icy-green-pine-trees-scenery-BO14MMJLMIk) | Landscape crop encoded as WebP |
+
+Both photographs are used under the [Unsplash License](https://unsplash.com/license), which permits commercial website use and does not require attribution. The photographer credits and original source links are retained here for reference.
+
 ## Pending approved content
 
-- Original logo
 - Official biography
 - Narration samples
 - Audiobook portfolio
