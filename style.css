@@ -76,18 +76,14 @@ button:focus-visible {
   gap: 16px;
 }
 
-.monogram,
-.hero-monogram,
-.footer-monogram {
-  font-family: Georgia, serif;
-  font-style: italic;
-  color: var(--gold);
-  letter-spacing: -7px;
+.site-logo {
+  display: block;
+  height: auto;
 }
 
-.monogram {
-  font-size: 42px;
-  padding-right: 7px;
+.nav-logo {
+  width: clamp(48px, 5vw, 58px);
+  flex-shrink: 0;
 }
 
 .brand-name {
@@ -155,89 +151,38 @@ nav a:hover {
   padding: 140px 24px 110px;
 }
 
-.forest {
+.hero-forest,
+.hero::before {
   position: absolute;
   inset: 0;
-  z-index: -5;
-  background:
-    url("assets/forest.svg")
-    center center / cover no-repeat;
 }
 
-.fog-container {
-  position: absolute;
-  inset: 0;
-  z-index: -4;
-  overflow: hidden;
-  pointer-events: none;
+.hero-forest {
+  z-index: -2;
 }
 
-.fog {
-  position: absolute;
-  width: 180%;
-  height: 75%;
-  left: -40%;
-  filter: blur(45px);
-  background:
-    radial-gradient(
-      ellipse at 20% 50%,
-      rgba(195,209,202,.45),
-      transparent 40%
-    ),
-    radial-gradient(
-      ellipse at 70% 40%,
-      rgba(177,195,184,.55),
-      transparent 45%
-    );
+.hero-forest img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 43%;
 }
 
-.fog-one {
-  top: 5%;
-  animation: drift 36s ease-in-out infinite alternate;
-}
-
-.fog-two {
-  top: 30%;
-  opacity: .8;
-  animation: drift 48s ease-in-out infinite alternate-reverse;
-}
-
-.fog-three {
-  bottom: -20%;
-  opacity: .9;
-  animation: drift 55s ease-in-out infinite alternate;
-}
-
-.fog-four {
-  top: -15%;
-  opacity: .45;
-  animation: drift 65s ease-in-out infinite alternate-reverse;
-}
-
-@keyframes drift {
-  from {
-    transform: translateX(-12%) scale(1);
-  }
-  to {
-    transform: translateX(18%) scale(1.25);
-  }
-}
-
-.hero-shade {
-  position: absolute;
-  inset: 0;
-  z-index: -3;
+.hero::before {
+  content: "";
+  z-index: -1;
   background:
     radial-gradient(
       ellipse at center,
-      rgba(9,20,16,.48),
-      rgba(9,20,16,.15) 70%
+      rgba(9,20,16,.62),
+      transparent 74%
     ),
     linear-gradient(
       to bottom,
-      rgba(13,23,21,.45),
-      transparent 40%,
-      #0d1715 100%
+      rgba(13,23,21,.24),
+      rgba(13,23,21,.18) 55%,
+      var(--shadow)
     );
 }
 
@@ -257,11 +202,11 @@ nav a:hover {
   }
 }
 
-.hero-monogram {
-  font-size: clamp(80px,12vw,145px);
-  line-height: 1.1;
-  margin-bottom: 35px;
-  text-shadow: 0 0 35px rgba(200,174,121,.2);
+.hero-logo {
+  width: clamp(88px, 13vw, 115px);
+  margin: 0 auto 28px;
+  outline: 1px solid var(--border);
+  box-shadow: 0 8px 30px rgba(9,20,16,.4);
 }
 
 .eyebrow {
@@ -500,11 +445,17 @@ h3 {
 
 .contact {
   background:
-    linear-gradient(
-      rgba(13,23,21,.8),
-      rgba(13,23,21,.94)
+    radial-gradient(
+      ellipse at center,
+      rgba(13,23,21,.78),
+      transparent 95%
     ),
-    url("assets/forest.svg") center / cover;
+    linear-gradient(
+      rgba(13,23,21,.36),
+      rgba(13,23,21,.27) 40%,
+      #09120f
+    ),
+    url("assets/oregon-forest-dusk.webp") center / cover no-repeat;
 }
 
 .contact .button {
@@ -518,8 +469,10 @@ footer {
   border-top: 1px solid var(--border);
 }
 
-.footer-monogram {
-  font-size: 55px;
+.footer-logo {
+  width: 82px;
+  margin: 0 auto;
+  outline: 1px solid var(--border);
 }
 
 .footer-name {
@@ -575,7 +528,7 @@ footer {
     padding: 80px 6%;
   }
 
-  .hero-monogram {
+  .hero-logo {
     margin-bottom: 20px;
   }
 

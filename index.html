@@ -6,6 +6,7 @@
 <meta name="description" content="Cryslin Shepard Narration. Where stories find their voice.">
 <meta name="theme-color" content="#142820">
 <title>Cryslin Shepard | Narration</title>
+<link rel="icon" type="image/webp" href="assets/cryslin-logo.webp">
 <link rel="stylesheet" href="style.css">
 <script src="script.js" defer></script>
 </head>
@@ -16,7 +17,7 @@
 
 <header class="header">
   <a href="#home" class="brand" aria-label="Cryslin Shepard home">
-    <span class="monogram">CS</span>
+    <img class="site-logo nav-logo" src="assets/cryslin-logo.webp" alt="" width="115" height="101">
     <span class="brand-name">Cryslin Shepard
       <small>NARRATION</small>
     </span>
@@ -42,19 +43,15 @@
 
 <section id="home" class="hero">
 
-  <div class="forest" aria-hidden="true"></div>
-
-  <div class="fog-container" aria-hidden="true">
-    <div class="fog fog-one"></div>
-    <div class="fog fog-two"></div>
-    <div class="fog fog-three"></div>
-    <div class="fog fog-four"></div>
-  </div>
-
-  <div class="hero-shade" aria-hidden="true"></div>
+  <picture class="hero-forest" aria-hidden="true">
+    <source media="(max-aspect-ratio: 1/1)" srcset="assets/north-cascades-fog-portrait.webp">
+    <img src="assets/north-cascades-fog.webp"
+      srcset="assets/north-cascades-fog-compact.webp 1280w, assets/north-cascades-fog.webp 2048w"
+      sizes="100vw" width="2048" height="1344" fetchpriority="high" alt="">
+  </picture>
 
   <div class="hero-content">
-    <div class="hero-monogram" aria-hidden="true">CS</div>
+    <img class="site-logo hero-logo" src="assets/cryslin-logo.webp" alt="" width="115" height="101">
 
     <p class="eyebrow">THE ART OF STORYTELLING</p>
 
@@ -185,7 +182,7 @@
 </main>
 
 <footer>
-  <div class="footer-monogram" aria-hidden="true">CS</div>
+  <img class="site-logo footer-logo" src="assets/cryslin-logo.webp" alt="" width="115" height="101">
   <p class="footer-name">Cryslin Shepard Narration</p>
   <p class="footer-tagline">Where stories find their voice.</p>
   <p class="copyright">
