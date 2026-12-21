@@ -4,14 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Cryslin Shepard, audiobook narrator. Immersive storytelling, distinct character voices and emotionally driven performances.">
-<meta name="theme-color" content="#101e19">
+<meta name="theme-color" content="#0b1713">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Cryslin Shepard Narration">
 <meta property="og:description" content="Where stories find their voice.">
 <title>Cryslin Shepard | Audiobook Narrator</title>
 <link rel="icon" type="image/webp" href="assets/cryslin-logo.webp">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="twilight.css">
+<link rel="preload" href="assets/fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="cinematic.css">
 <script src="links.js" defer></script>
 <script src="script.js" defer></script>
 </head>
@@ -78,7 +78,7 @@
 
 <main id="main">
 
-<section id="home" class="hero">
+<section id="home" class="hero" aria-labelledby="hero-title">
 
   <picture class="hero-forest" aria-hidden="true">
     <source media="(max-aspect-ratio: 1/1)"
@@ -91,22 +91,22 @@
       fetchpriority="high" alt="">
   </picture>
 
+  <div class="hero-shade" aria-hidden="true"></div>
+
   <div class="fog-container" aria-hidden="true">
     <div class="fog fog-one"></div>
     <div class="fog fog-two"></div>
-    <div class="fog fog-three"></div>
-    <div class="fog fog-four"></div>
   </div>
 
-  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="hero-matte" aria-hidden="true"></div>
 
   <div class="hero-content">
+    <div class="hero-kicker">
+      <img class="site-logo hero-logo" src="assets/cryslin-logo.webp" alt="" width="115" height="101">
+      <p class="eyebrow">WELCOME TO</p>
+    </div>
 
-    <img class="site-logo hero-logo" src="assets/cryslin-logo.webp" alt="" width="115" height="101">
-
-    <p class="eyebrow">WELCOME TO</p>
-
-    <h1>Cryslin Shepard</h1>
+    <h1 id="hero-title">Cryslin <em>Shepard</em></h1>
 
     <p class="profession">AUDIOBOOK NARRATOR</p>
 
@@ -161,26 +161,26 @@
 
 </section>
 
-<section id="portfolio" class="section portfolio">
+<section id="portfolio" class="section portfolio" aria-labelledby="portfolio-title">
 
   <div class="section-inner">
 
-    <p class="eyebrow">THE AUDIOBOOK COLLECTION</p>
-
-    <h2>Featured Projects</h2>
-
-    <div class="section-ornament">✧ ───── ✧ ───── ✧</div>
-
-    <p class="intro">
-      Immersive Narratives in Multiple Genres
-    </p>
-
-    <p class="section-description">
-      Explore a selection of my audiobook narration and
-      voice work, featuring immersive storytelling,
-      distinct character voices, and emotionally driven
-      performances.
-    </p>
+    <div class="section-heading portfolio-heading">
+      <div>
+        <p class="eyebrow">THE AUDIOBOOK COLLECTION</p>
+        <h2 id="portfolio-title">Featured Projects</h2>
+        <div class="section-ornament" aria-hidden="true">✧ ───── ✧ ───── ✧</div>
+      </div>
+      <div class="section-deck">
+        <p class="intro">Immersive Narratives in Multiple Genres</p>
+        <p class="section-description">
+          Explore a selection of my audiobook narration and
+          voice work, featuring immersive storytelling,
+          distinct character voices, and emotionally driven
+          performances.
+        </p>
+      </div>
+    </div>
 
     <div class="project-grid" data-carousel="audiobook">
 
@@ -191,6 +191,10 @@
           <span>CRYMSYN HART</span>
           <strong>Shadow<br>&amp; Ash</strong>
           <small>AUDIOBOOK</small>
+          <img src="assets/books/shadow-and-ash.webp"
+            srcset="assets/books/display/shadow-and-ash-480.webp 480w, assets/books/display/shadow-and-ash-960.webp 960w, assets/books/shadow-and-ash.webp 2048w"
+            sizes="(max-width: 650px) 76vw, 340px" width="2048" height="2048"
+            loading="lazy" decoding="async" alt="Shadow &amp; Ash audiobook cover">
         </div>
 
         <div class="project-info">
@@ -212,6 +216,10 @@
           <span>CRYMSYN HART</span>
           <strong>Dragonkin</strong>
           <small>AUDIOBOOK</small>
+          <img src="assets/books/dragonkin.webp"
+            srcset="assets/books/display/dragonkin-480.webp 480w, assets/books/display/dragonkin-960.webp 960w, assets/books/dragonkin.webp 1080w"
+            sizes="(max-width: 650px) 76vw, 340px" width="1080" height="1080"
+            loading="lazy" decoding="async" alt="Dragonkin audiobook cover">
         </div>
 
         <div class="project-info">
@@ -236,6 +244,10 @@
           <span>LILIAN LOHR</span>
           <strong>Kingdom of Cursed Fate</strong>
           <small>AUDIOBOOK</small>
+          <img src="assets/books/kingdom-of-cursed-fate.webp"
+            srcset="assets/books/display/kingdom-of-cursed-fate-480.webp 480w, assets/books/display/kingdom-of-cursed-fate-960.webp 960w, assets/books/kingdom-of-cursed-fate.webp 2048w"
+            sizes="(max-width: 650px) 76vw, 340px" width="2048" height="2048"
+            loading="lazy" decoding="async" alt="Kingdom of Cursed Fate audiobook cover">
         </div>
 
         <div class="project-info">
@@ -255,6 +267,10 @@
           <span>CHEYENNE KUENLE</span>
           <strong>A Forbidden Love</strong>
           <small>LOVE &amp; PRESTIGE — BOOK ONE</small>
+          <img src="assets/books/a-forbidden-love.webp"
+            srcset="assets/books/display/a-forbidden-love-480.webp 480w, assets/books/display/a-forbidden-love-960.webp 960w, assets/books/a-forbidden-love.webp 1254w"
+            sizes="(max-width: 650px) 76vw, 340px" width="1254" height="1254"
+            loading="lazy" decoding="async" alt="A Forbidden Love audiobook cover">
         </div>
 
         <div class="project-info">
@@ -278,47 +294,45 @@
 
 </section>
 
-<section id="demos" class="section demos">
+<section id="demos" class="section demos" aria-labelledby="demos-title">
 
   <div class="section-inner">
 
-    <p class="eyebrow">THE VOICE COLLECTION</p>
-    <h2>Voice Samples</h2>
-    <div class="section-ornament">✧ ───── ✧ ───── ✧</div>
-
-    <p class="intro">
-      Performance rooted in emotion, character, and story.
-    </p>
+    <div class="section-heading">
+      <p class="eyebrow">THE VOICE COLLECTION</p>
+      <h2 id="demos-title">Voice Samples</h2>
+      <div class="section-ornament" aria-hidden="true">✧ ───── ✧ ───── ✧</div>
+      <p class="intro">
+        Performance rooted in emotion, character, and story.
+      </p>
+    </div>
 
     <div class="card-grid">
 
       <article class="glass-card audio-card">
         <p class="eyebrow">SAMPLE 01</p>
-        <div class="sound-wave" aria-hidden="true"></div>
         <h3>Tense and Emotional Dialogue</h3>
-        <div class="audio-slot"
-          data-audio="assets/audio/emotional-dialogue.mp3">
-          <p class="sample-status">Recording awaiting upload</p>
+        <div class="audio-slot">
+          <audio controls preload="none" src="assets/audio/emotional-dialogue.mp3" aria-label="Tense and Emotional Dialogue"></audio>
+          <p class="sample-status" role="status" hidden>Recording awaiting upload</p>
         </div>
       </article>
 
       <article class="glass-card audio-card">
         <p class="eyebrow">SAMPLE 02</p>
-        <div class="sound-wave" aria-hidden="true"></div>
         <h3>Narrative</h3>
-        <div class="audio-slot"
-          data-audio="assets/audio/narrative.mp3">
-          <p class="sample-status">Recording awaiting upload</p>
+        <div class="audio-slot">
+          <audio controls preload="none" src="assets/audio/narrative.mp3" aria-label="Narrative"></audio>
+          <p class="sample-status" role="status" hidden>Recording awaiting upload</p>
         </div>
       </article>
 
       <article class="glass-card audio-card">
         <p class="eyebrow">SAMPLE 03</p>
-        <div class="sound-wave" aria-hidden="true"></div>
         <h3>Character Dialogue</h3>
-        <div class="audio-slot"
-          data-audio="assets/audio/character-dialogue.mp3">
-          <p class="sample-status">Recording awaiting upload</p>
+        <div class="audio-slot">
+          <audio controls preload="none" src="assets/audio/character-dialogue.mp3" aria-label="Character Dialogue"></audio>
+          <p class="sample-status" role="status" hidden>Recording awaiting upload</p>
         </div>
       </article>
 
@@ -328,13 +342,15 @@
 
 </section>
 
-<section id="about" class="section experience">
+<section id="about" class="section experience" aria-labelledby="about-title">
 
   <div class="section-inner">
 
-    <p class="eyebrow">BEHIND THE VOICE</p>
-    <h2>Experience and Expertise</h2>
-    <div class="section-ornament">✧ ───── ✧ ───── ✧</div>
+    <div class="section-heading">
+      <p class="eyebrow">BEHIND THE VOICE</p>
+      <h2 id="about-title">Experience and Expertise</h2>
+      <div class="section-ornament" aria-hidden="true">✧ ───── ✧ ───── ✧</div>
+    </div>
 
     <div class="expertise-grid">
 
@@ -378,14 +394,14 @@
 
 </section>
 
-<section id="philosophy" class="section philosophy">
+<section id="philosophy" class="section philosophy" aria-labelledby="philosophy-title">
 
   <div class="philosophy-frame">
 
     <p class="eyebrow">THE ART OF NARRATION</p>
-    <h2>Vivid Storytelling Through Voice</h2>
+    <h2 id="philosophy-title">Vivid Storytelling Through Voice</h2>
 
-    <div class="section-ornament">✧ ───── ✧ ───── ✧</div>
+    <div class="section-ornament" aria-hidden="true">✧ ───── ✧ ───── ✧</div>
 
     <p class="philosophy-lead">
       Every story deserves a voice that makes
@@ -412,13 +428,15 @@
 
 </section>
 
-<section id="testimonials" class="section testimonials">
+<section id="testimonials" class="section testimonials" aria-labelledby="testimonials-title">
 
   <div class="section-inner">
 
-    <p class="eyebrow">WORDS FROM AUTHORS AND LISTENERS</p>
-    <h2>Crafting Immersive Narratives</h2>
-    <div class="section-ornament">✧ ───── ✧ ───── ✧</div>
+    <div class="section-heading">
+      <p class="eyebrow">WORDS FROM AUTHORS AND LISTENERS</p>
+      <h2 id="testimonials-title">Crafting Immersive Narratives</h2>
+      <div class="section-ornament" aria-hidden="true">✧ ───── ✧ ───── ✧</div>
+    </div>
 
     <div class="testimonial-grid" data-carousel="testimonial">
 
@@ -470,13 +488,15 @@
 
 </section>
 
-<section id="faq" class="section faq">
+<section id="faq" class="section faq" aria-labelledby="faq-title">
 
   <div class="section-inner narrow">
 
-    <p class="eyebrow">DISCOVER MORE</p>
-    <h2>Frequently Asked Questions</h2>
-    <div class="section-ornament">✧ ───── ✧ ───── ✧</div>
+    <div class="section-heading">
+      <p class="eyebrow">DISCOVER MORE</p>
+      <h2 id="faq-title">Frequently Asked Questions</h2>
+      <div class="section-ornament" aria-hidden="true">✧ ───── ✧ ───── ✧</div>
+    </div>
 
     <div class="faq-list">
 
@@ -520,15 +540,17 @@
 
 </section>
 
-<section id="inquiry" class="section inquiry">
+<section id="inquiry" class="section inquiry" aria-labelledby="inquiry-title">
 
   <div class="inquiry-frame">
 
-    <p class="eyebrow">FOR AUTHORS AND PRODUCERS</p>
-    <h2>Bring Your Story to Life</h2>
-    <div class="section-ornament">✧ ───── ✧ ───── ✧</div>
+    <div class="section-heading">
+      <p class="eyebrow">FOR AUTHORS AND PRODUCERS</p>
+      <h2 id="inquiry-title">Bring Your Story to Life</h2>
+      <div class="section-ornament" aria-hidden="true">✧ ───── ✧ ───── ✧</div>
 
-    <p class="intro">Prepare your audiobook project inquiry.</p>
+      <p class="intro">Prepare your audiobook project inquiry.</p>
+    </div>
 
     <form id="project-form">
 
@@ -615,14 +637,14 @@
 
 </section>
 
-<section id="contact" class="section contact">
+<section id="contact" class="section contact" aria-labelledby="contact-title">
 
   <div class="section-inner narrow">
 
     <p class="eyebrow">FOLLOW THE STORY</p>
-    <h2>Let's Create Magic</h2>
+    <h2 id="contact-title">Let's Create Magic</h2>
 
-    <div class="section-ornament">✧ ───── ✧ ───── ✧</div>
+    <div class="section-ornament" aria-hidden="true">✧ ───── ✧ ───── ✧</div>
 
     <p class="intro">Connect with Me</p>
 
@@ -642,6 +664,8 @@
 </main>
 
 <footer>
+
+  <p class="footer-inscription" aria-hidden="true">✦ CRYSLIN SHEPARD NARRATION ✦</p>
 
   <img class="site-logo footer-logo" src="assets/cryslin-logo.webp" alt="" width="115" height="101">
 

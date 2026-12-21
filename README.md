@@ -18,6 +18,9 @@ python3 -m http.server 8000
 - Reduced-motion support
 - No external JavaScript dependencies
 - No tracking scripts
+- Self-hosted Cinzel and Cormorant Garamond fonts; their licenses are in `assets/fonts/`
+- Responsive cover renditions in `assets/books/display/`; original art is retained in `assets/books/`
+- Custom audio controls with waveforms derived from the original recordings and native controls as a fallback
 
 ## Photography credits
 
