@@ -1,0 +1,51 @@
+name: Verify SRI Hashes
+on:
+  push:
+    branches: [main, "feature/**"]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  verify-sri:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@11d5960a3267783295d6245158c3835a1230a186 # v4
+        with:
+          persist-credentials: false
+      - name: Check SHA-384 integrity digests in index.html
+        run: |
+          python3 - << 'PY'
+          import base64, hashlib, re, sys
+          from pathlib import Path
+
+          html = Path("index.html").read_text()
+          tags = re.findall(r'<(?:link|script)[^>]*>', html, re.I)
+          errors = []
+
+          for tag in tags:
+              is_css = re.search(r'<link[^>]*rel=["']stylesheet["']', tag, re.I)
+              is_js = re.search(r'<script[^>]*src=', tag, re.I)
+              if not (is_css or is_js):
+                  continue
+              url_m = re.search(r'(?:href|src)=["']([^"']+)["']', tag, re.I)
+              if not url_m or url_m.group(1).startswith(("http://", "https://", "//")):
+                  continue
+              asset = url_m.group(1).split("?")[0].split("#")[0].lstrip("/")
+              int_m = re.search(r'integrity=["'](sha384-[A-Za-z0-9+/=]+)["']', tag, re.I)
+              if not int_m:
+                  errors.append(f"Missing SHA-384 integrity attribute on {asset}")
+                  continue
+              expected = "sha384-" + base64.b64encode(hashlib.sha384(Path(asset).read_bytes()).digest()).decode("ascii")
+              if int_m.group(1) != expected:
+                  errors.append(f"Hash mismatch for {asset}: HTML has {int_m.group(1)}, file is {expected}")
+
+          if errors:
+              print("\n".join(errors))
+              sys.exit(1)
+          print("All local CSS and JS SRI hashes match.")
+          PY
