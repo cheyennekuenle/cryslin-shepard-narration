@@ -3,3 +3,6 @@
 *.zip
 *.security-backup
 *.pre-audit-backup
+
+# Local Netlify folder
+.netlify
