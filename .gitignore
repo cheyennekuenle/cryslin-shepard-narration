@@ -1,0 +1,5 @@
+
+# Local backups & archives
+*.zip
+*.security-backup
+*.pre-audit-backup

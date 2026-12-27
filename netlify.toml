@@ -1,27 +1,30 @@
-# ADVANCED WEBSITE SECURITY CONFIGURATION
+[build]
+  publish = "."
 
 [[headers]]
   for = "/*"
-
   [headers.values]
+    # Maximum HSTS (2 years + subdomains + preload ready)
+    Strict-Transport-Security = "max-age=63072000; includeSubDomains; preload"
 
-    # HTTPS protection
-    Strict-Transport-Security = "max-age=31536000"
-
-    # Prevent MIME sniffing
-    X-Content-Type-Options = "nosniff"
-
-    # Prevent clickjacking
+    # Clickjacking & MIME-sniffing protection
     X-Frame-Options = "DENY"
-
-    # Referrer privacy
+    X-Content-Type-Options = "nosniff"
+    X-Permitted-Cross-Domain-Policies = "none"
     Referrer-Policy = "strict-origin-when-cross-origin"
 
-    # Disable unnecessary browser permissions
-    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+    # Cross-Origin isolation (Spectre & cross-window leak protection)
+    Cross-Origin-Opener-Policy = "same-origin"
+    Cross-Origin-Resource-Policy = "same-origin"
+    Cross-Origin-Embedder-Policy = "require-corp"
 
-    # Prevent legacy cross-domain policies
-    X-Permitted-Cross-Domain-Policies = "none"
+    # Disable unused browser hardware & tracking APIs
+    Permissions-Policy = "accelerometer=(), autoplay=(self), camera=(), display-capture=(), encrypted-media=(), fullscreen=(self), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), publickey-credentials-get=(), screen-wake-lock=(), sync-xhr=(), usb=(), web-share=(), xr-spatial-tracking=()"
 
-    # Advanced XSS mitigation
-    Content-Security-Policy-Report-Only = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'; upgrade-insecure-requests"
+    # Strict Content Security Policy (zero external dependencies)
+    Content-Security-Policy = "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
