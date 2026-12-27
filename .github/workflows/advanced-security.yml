@@ -1,0 +1,28 @@
+name: Advanced Security
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 3 * * 1"
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Dependency audit
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci
+            npm audit --audit-level=high
+          fi
+      - name: Check sensitive files
+        run: |
+          if git ls-files | grep -E "(^|/)(\.env|\.env\..+|id_rsa|id_ed25519|.*\.pem|.*\.key)$"; then
+            exit 1
+          fi
