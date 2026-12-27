@@ -1,4 +1,4 @@
-Contact: mailto:YOUR_EMAIL_HERE
+Contact: https://netlify.app
 Expires: 2027-12-27T00:00:00.000Z
 Preferred-Languages: en
 Canonical: https://netlify.app
